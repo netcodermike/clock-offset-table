@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "dates": 2,
+    "zones": 3
+  }
+}
