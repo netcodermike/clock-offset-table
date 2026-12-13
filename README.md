@@ -16,6 +16,8 @@ Replace `sample.json` with a JSON file following the same structure. The app pri
 
 Provide an ISO instant with explicit time zone and a list of distinct IANA zone names. The host JavaScript runtime supplies time zone rules.
 
+The report includes the normalized UTC instant. Set the optional JSON field `"includeSeconds": true` to display seconds in each local time. The default display stays at hour and minute precision.
+
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
